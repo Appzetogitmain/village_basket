@@ -1,5 +1,7 @@
 import os
 
+import utils.transport
+import utils.session
 def replace_in_file(file_path, search_text, replace_text):
     with open(file_path, 'r', encoding='utf-8') as f:
         content = f.read()
